@@ -1,4 +1,37 @@
 @font-face {
+    font-family: 'ReSquare';
+    src: local('ReSquare Regular'), local('ReSquare-Regular'),
+    url('../assets/fonts/resquare/ReSquare-Regular.woff2') format('woff2'),
+    url('../assets/fonts/resquare/ReSquare-Regular.woff') format('woff'),
+    url('../assets/fonts/resquare/ReSquare-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ReSquare';
+    src: local('ReSquare Bold'), local('ReSquare-Bold'),
+    url('../assets/fonts/resquare/ReSquare-Bold.woff2') format('woff2'),
+    url('../assets/fonts/resquare/ReSquare-Bold.woff') format('woff'),
+    url('../assets/fonts/resquare/ReSquare-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ReSquare Med';
+    src: local('ReSquare Medium'), local('ReSquare-Medium'),
+    url('../assets/fonts/resquare/ReSquare-Medium.woff2') format('woff2'),
+    url('../assets/fonts/resquare/ReSquare-Medium.woff') format('woff'),
+    url('../assets/fonts/resquare/ReSquare-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
     font-family: 'Pixelify Sans';
     src: local('Pixelify Sans Regular'), local('PixelifySans-Regular'),
     url('../assets/fonts/pixelify-sans/PixelifySans-Regular.woff2') format('woff2'),
