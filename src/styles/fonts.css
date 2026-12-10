@@ -1,76 +1,32 @@
 @font-face {
-    font-family: 'ReSquare';
-    src: local('ReSquare Regular'), local('ReSquare-Regular'),
-    url('../assets/fonts/resquare/ReSquare-Regular.woff2') format('woff2'),
-    url('../assets/fonts/resquare/ReSquare-Regular.woff') format('woff'),
-    url('../assets/fonts/resquare/ReSquare-Regular.ttf') format('truetype');
+    font-family: 'Saira Stencil';
+    src: local('Saira Stencil Thin'), local('SairaStencil-Thin'),
+    url('../assets/fonts/saira-stencil/SairaStencil-Thin.woff2') format('woff2'),
+    url('../assets/fonts/saira-stencil/SairaStencil-Thin.woff') format('woff'),
+    url('../assets/fonts/saira-stencil/SairaStencil-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Saira Stencil';
+    src: local('Saira Stencil Thin Italic'), local('SairaStencil-ThinItalic'),
+    url('../assets/fonts/saira-stencil/SairaStencil-ThinItalic.woff2') format('woff2'),
+    url('../assets/fonts/saira-stencil/SairaStencil-ThinItalic.woff') format('woff'),
+    url('../assets/fonts/saira-stencil/SairaStencil-ThinItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gajraj One';
+    src: local('Gajraj One Regular'), local('GajrajOne-Regular'),
+    url('../assets/fonts/gajraj-one/GajrajOne-Regular.woff2') format('woff2'),
+    url('../assets/fonts/gajraj-one/GajrajOne-Regular.woff') format('woff'),
+    url('../assets/fonts/gajraj-one/GajrajOne-Regular.ttf') format('truetype');
     font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'ReSquare';
-    src: local('ReSquare Bold'), local('ReSquare-Bold'),
-    url('../assets/fonts/resquare/ReSquare-Bold.woff2') format('woff2'),
-    url('../assets/fonts/resquare/ReSquare-Bold.woff') format('woff'),
-    url('../assets/fonts/resquare/ReSquare-Bold.ttf') format('truetype');
-    font-weight: bold;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'ReSquare Med';
-    src: local('ReSquare Medium'), local('ReSquare-Medium'),
-    url('../assets/fonts/resquare/ReSquare-Medium.woff2') format('woff2'),
-    url('../assets/fonts/resquare/ReSquare-Medium.woff') format('woff'),
-    url('../assets/fonts/resquare/ReSquare-Medium.ttf') format('truetype');
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Pixelify Sans';
-    src: local('Pixelify Sans Regular'), local('PixelifySans-Regular'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-Regular.woff2') format('woff2'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-Regular.woff') format('woff'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Pixelify Sans';
-    src: local('Pixelify Sans Medium'), local('PixelifySans-Medium'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-Medium.woff2') format('woff2'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-Medium.woff') format('woff'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-Medium.ttf') format('truetype');
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Pixelify Sans';
-    src: local('Pixelify Sans SemiBold'), local('PixelifySans-SemiBold'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-SemiBold.woff2') format('woff2'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-SemiBold.woff') format('woff'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-SemiBold.ttf') format('truetype');
-    font-weight: 600;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Pixelify Sans';
-    src: local('Pixelify Sans Bold'), local('PixelifySans-Bold'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-Bold.woff2') format('woff2'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-Bold.woff') format('woff'),
-    url('../assets/fonts/pixelify-sans/PixelifySans-Bold.ttf') format('truetype');
-    font-weight: bold;
     font-style: normal;
     font-display: swap;
 }
