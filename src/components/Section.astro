@@ -1,0 +1,17 @@
+---
+import type {SectionMeta} from "../data/types.ts";
+
+interface Props {
+    section: SectionMeta
+}
+
+const {section} = Astro.props;
+---
+
+<section id={section.id} aria-labelledby={`${section.id}-heading`} class="scroll-mt-16 py-8">
+    <h2 id={`${section.id}-heading`} class="font-display mb-6 text-xl text-ansi-amber" data-reveal>
+        <span class="sr-only">{section.id}</span>
+        <span aria-hidden="true"><span class="text-ansi-green">$</span> {section.command}</span>
+    </h2>
+    <slot/>
+</section>

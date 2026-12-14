@@ -1,8 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Hero from "../components/Hero.astro";
+import Section from "../components/Section.astro";
+import {SECTIONS} from "../data/sections.ts";
+import {portfolio} from "../data/portfolio.ts";
 ---
 
 <Layout>
     <Hero/>
+    <Section section={SECTIONS.summary}>
+        <p class="leading-relaxed text-olive-200" data-reveal>{portfolio.identity.summary}</p>
+    </Section>
 </Layout>
