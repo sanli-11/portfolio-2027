@@ -1,0 +1,22 @@
+---
+import {portfolio} from "../data/portfolio.ts";
+import {NAV_SECTIONS} from "../data/sections.ts";
+---
+
+<header class="sticky top-0 z-40 border-b border-olive-800/60 bg-olive-950/85 backdrop-blur">
+    <div class="wrap flex items-center justify-between gap-4 py-3">
+        <a href="#top" class="font-display text-lg text-ansi-green">@{portfolio.identity.handle}</a>
+
+        <nav aria-label="Primary">
+            <ul class="flex flex-wrap justify-end gap-x-5 gap-y-1 text-sm">
+                {NAV_SECTIONS.map(({id}) => (
+                        <li>
+                            <a href={`#${id}`} class="text-olive-300 transition-colors hover:text-ansi-green">
+                                {id}
+                            </a>
+                        </li>
+                ))}
+            </ul>
+        </nav>
+    </div>
+</header>
