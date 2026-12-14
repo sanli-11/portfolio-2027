@@ -11,7 +11,8 @@ import {formatDateRange} from '../utils/formatDateRange';
                 <li data-reveal style={`--i:${i}`}>
                     <p class="text-sm text-ansi-cyan">{formatDateRange(job.start, job.end)}</p>
                     <h3 class="font-display mt-1 text-lg text-olive-50">{job.company} — {job.role}</h3>
-                    {job.location && <p class="text-sm text-olive-400">{job.location}</p>}
+                    {'location' in job && typeof job.location === 'string' && job.location &&
+                            <p class="text-sm text-olive-400">{job.location}</p>}
                     <ul class="mt-2 space-y-1 text-olive-200">
                         {job.highlights.map((h) => (
                                 <li class="before:mr-2 before:text-ansi-green before:content-['>']">{h}</li>
