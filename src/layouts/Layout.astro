@@ -1,23 +1,42 @@
 ---
 import '../styles/fonts.css';
 import "../styles/global.css";
+import {portfolio} from "../data/portfolio.ts";
+import Header from "../components/Header.astro";
+
+interface Props {
+    title?: string;
+    description?: string
+}
+const {identity} = portfolio;
+const {
+    title = `${identity.name} — ${identity.role}`,
+    description = identity.summary,
+} = Astro.props;
 ---
 
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="shortcut icon" href="/favicon.ico" />
-		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-		<meta name="apple-mobile-web-app-title" content="HassanAli Portfolio" />
-		<link rel="manifest" href="/site.webmanifest" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96"/>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+    <link rel="shortcut icon" href="/favicon.ico"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"/>
+    <meta name="apple-mobile-web-app-title" content="HassanAli Portfolio"/>
+    <link rel="manifest" href="/site.webmanifest"/>
+    <meta name="generator" content={Astro.generator}/>
+    <meta name="description" content={description}/>
+    <meta property="og:title" content={title}/>
+    <meta property="og:description" content={description}/>
+    <title>{title}</title>
+</head>
+<body id="top" class="bg-olive-950 text-olive-100 antialiased">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:p-2 focus:text-ansi-green">Skip to content</a>
+<Header/>
+<main id="main" class="wrap">
+<slot/>
+</main>
+</body>
 </html>
