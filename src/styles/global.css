@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-    --font-sans: 'Saira Stencil', ui-sans-serif, system-ui, sans-serif;
-    --font-display: 'Gajraj One', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: "Saira Stencil", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Gajraj One", ui-sans-serif, system-ui, sans-serif;
     --color-ansi-green: #8ae234;
     --color-ansi-amber: #fcc23c;
     --color-ansi-cyan: #34e2e2;
@@ -25,17 +25,21 @@ html {
 
 /* CRT scanlines */
 body::before {
-    content: '';
+    content: "";
     position: fixed;
     inset: 0;
     z-index: 50;
     pointer-events: none;
-    background: repeating-linear-gradient(to bottom, transparent 0 2px, rgb(0 0 0 / 0.12) 2px 3px);
+    background: repeating-linear-gradient(
+            to bottom,
+            transparent 0 2px,
+            rgb(0 0 0 / 0.12) 2px 3px
+    );
 }
 
 /* Blinking block cursor */
 .cursor::after {
-    content: '█';
+    content: "█";
     margin-left: 0.1em;
     color: var(--color-ansi-green);
     animation: blink 1s steps(1) infinite;

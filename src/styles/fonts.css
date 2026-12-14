@@ -1,31 +1,34 @@
 @font-face {
-    font-family: 'Saira Stencil';
-    src: local('Saira Stencil Thin'), local('SairaStencil-Thin'),
-    url('/fonts/saira-stencil/SairaStencil-Thin.woff2') format('woff2'),
-    url('/fonts/saira-stencil/SairaStencil-Thin.woff') format('woff'),
-    url('/fonts/saira-stencil/SairaStencil-Thin.ttf') format('truetype');
+    font-family: "Saira Stencil";
+    src: local("Saira Stencil Thin"),
+    local("SairaStencil-Thin"),
+    url("/fonts/saira-stencil/SairaStencil-Thin.woff2") format("woff2"),
+    url("/fonts/saira-stencil/SairaStencil-Thin.woff") format("woff"),
+    url("/fonts/saira-stencil/SairaStencil-Thin.ttf") format("truetype");
     font-weight: 100;
     font-style: normal;
     font-display: swap;
 }
 
 @font-face {
-    font-family: 'Saira Stencil';
-    src: local('Saira Stencil Thin Italic'), local('SairaStencil-ThinItalic'),
-    url('/fonts/saira-stencil/SairaStencil-ThinItalic.woff2') format('woff2'),
-    url('/fonts/saira-stencil/SairaStencil-ThinItalic.woff') format('woff'),
-    url('/fonts/saira-stencil/SairaStencil-ThinItalic.ttf') format('truetype');
+    font-family: "Saira Stencil";
+    src: local("Saira Stencil Thin Italic"),
+    local("SairaStencil-ThinItalic"),
+    url("/fonts/saira-stencil/SairaStencil-ThinItalic.woff2") format("woff2"),
+    url("/fonts/saira-stencil/SairaStencil-ThinItalic.woff") format("woff"),
+    url("/fonts/saira-stencil/SairaStencil-ThinItalic.ttf") format("truetype");
     font-weight: 100;
     font-style: italic;
     font-display: swap;
 }
 
 @font-face {
-    font-family: 'Gajraj One';
-    src: local('Gajraj One Regular'), local('GajrajOne-Regular'),
-    url('/fonts/gajraj-one/GajrajOne-Regular.woff2') format('woff2'),
-    url('/fonts/gajraj-one/GajrajOne-Regular.woff') format('woff'),
-    url('/fonts/gajraj-one/GajrajOne-Regular.ttf') format('truetype');
+    font-family: "Gajraj One";
+    src: local("Gajraj One Regular"),
+    local("GajrajOne-Regular"),
+    url("/fonts/gajraj-one/GajrajOne-Regular.woff2") format("woff2"),
+    url("/fonts/gajraj-one/GajrajOne-Regular.woff") format("woff"),
+    url("/fonts/gajraj-one/GajrajOne-Regular.ttf") format("truetype");
     font-weight: normal;
     font-style: normal;
     font-display: swap;
