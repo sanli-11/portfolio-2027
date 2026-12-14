@@ -1,0 +1,39 @@
+---
+import {portfolio} from "../data/portfolio.ts";
+
+const {identity, contact, education, experience} = portfolio
+const rows = [
+    {key: 'role', value: identity.role},
+    {key: 'loc', value: contact.location},
+    {key: 'edu', value: `${education[0].school} ('${education[0].end.slice(-2)})`},
+    {key: 'prev', value: `${experience[0].company} · ${experience[0].role}`}
+]
+const links = [
+    {label: 'email', href: `mailto:${contact.email}`},
+    {label: 'phone', href: `tel:${contact.phone}`},
+    ...contact.links
+]
+---
+
+<section aria-labelledby="hero-name" class="pt-14 pb-6">
+    <p class="text-sm text-ansi-green" data-reveal>whoami</p>
+    <h1 id="hero-name" class="font-display mt-1 text-4xl text-olive-50 sm:text-5xl" data-typewriter>{identity.name}</h1>
+    <p class="mt-3 text-lg text-olive-300" data-reveal style="--i:4">{identity.tagline}</p>
+    <dl class="mt-6 grid grid-cols-[4rem_1fr] gap-y-1 text-sm" data-reveal style="--i:6">
+        {rows.map(({key, value}) => (
+                <Fragment>
+                    <dt class="text-ansi-cyan">{key}</dt>
+                    <dd>{value}</dd>
+                </Fragment>
+        ))}
+    </dl>
+    <p class="mt-4 text-sm text-ansi-amber" data-reveal style="--i:8">{identity.tags.join('·')}</p>
+    <ul class="mt-3 flex flex-wrap gap-x-2 text-sm" data-reveal style="--i:10">
+        {links.map(({label, href}) => (
+                <li class="before:mr-2 before:text-olive-600 before:content-['·'] first:before:content-none">
+                    <a href={href} class="text-ansi-cyan hover:underline">{label}</a>
+                </li>
+        ))}
+    </ul>
+</section>
+
