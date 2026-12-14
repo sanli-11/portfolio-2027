@@ -1,0 +1,11 @@
+---
+import {portfolio} from "../data/portfolio.ts";
+---
+
+<footer class="border-t border-olive-800/60 py-6 text-sm text-olive-400">
+    <div class="wrap">
+        © {new Date().getFullYear()} {portfolio.identity.name} Portfolio · built with <a
+            class="text-ansi-cyan hover:underline"
+            href="https://astro.build">Astro</a>
+    </div>
+</footer>
