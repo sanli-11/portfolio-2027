@@ -45,6 +45,27 @@ body::before {
     animation: blink 1s steps(1) infinite;
 }
 
+/* Stepped reveal on scroll; --i staggers siblings. Only active once JS adds `.js`. */
+.js [data-reveal] {
+    opacity: 0;
+    transform: translateY(0.5rem);
+    transition: opacity 0.4s steps(5), transform 0.4s steps(5);
+    transition-delay: calc(var(--i, 0) * 80ms);
+}
+
+.js [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+[data-typewriter] {
+    min-height: 1lh;
+}
+
+.js [data-typewriter]:not(.is-typing) {
+    visibility: hidden;
+}
+
 @keyframes blink {
     50% {
         opacity: 0;
@@ -58,5 +79,11 @@ body::before {
 
     .cursor::after {
         animation: none;
+    }
+
+    .js [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
     }
 }
