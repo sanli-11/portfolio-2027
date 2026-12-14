@@ -1,0 +1,16 @@
+---
+import Section from './Section.astro';
+import {SECTIONS} from '../data/sections';
+import {portfolio} from '../data/portfolio';
+import {formatDateRange} from '../utils/formatDateRange';
+---
+
+<Section section={SECTIONS.education}>
+    {portfolio.education.map((e) => (
+            <div data-reveal>
+                <p class="text-sm text-ansi-cyan">{formatDateRange(e.start, e.end)}</p>
+                <h3 class="font-display text-lg text-olive-50">{e.degree}</h3>
+                <p class="text-olive-200">{e.school} · GPA {e.gpa}</p>
+            </div>
+    ))}
+</Section>
