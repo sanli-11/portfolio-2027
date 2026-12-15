@@ -12,9 +12,19 @@ export const portfolio = {
     },
     contact: {
         location: "Islamabad, Pakistan",
-        email: "sanli.has11@gmail.com",
-        phone: "+92 309 8193206",
-        links: [{label: "github", href: "github.com/sanli-11"}],
+        links: [
+            {
+                label: "email",
+                href: "mailto:sanli.has11@gmail.com",
+                icon: "hugeicons:mail-01",
+            },
+            {label: "phone", href: "tel:+923098193206", icon: "hugeicons:call"},
+            {
+                label: "github",
+                href: "https://github.com/sanli-11",
+                icon: "hugeicons:github",
+            },
+        ],
     },
     experience: [
         {

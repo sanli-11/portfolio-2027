@@ -12,11 +12,15 @@ export interface Identity {
     tags: string[];
 }
 
+export interface ContactLink {
+    label: string;
+    href: string;
+    icon: string;
+}
+
 export interface Contact {
     location: string;
-    email: string;
-    phone: string;
-    links: { label: string; href: string }[];
+    links: ContactLink[];
 }
 
 export interface Experience {

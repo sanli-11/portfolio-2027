@@ -1,0 +1,21 @@
+---
+import {Icon} from "astro-icon/components";
+import type {ContactLink} from "../data/types.ts";
+
+interface Props {
+    links: readonly ContactLink[];
+}
+
+const {links} = Astro.props;
+---
+
+<ul class="flex flex-wrap gap-x-4 gap-y-1 text-sm">
+    {links.map(({label, href, icon}) => (
+            <li>
+                <a href={href} class="inline-flex items-center gap-1.5 text-ansi-cyan hover:underline">
+                    <Icon name={icon} class="size-4" aria-hidden="true"/>
+                    {label}
+                </a>
+            </li>
+    ))}
+</ul>
