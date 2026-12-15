@@ -1,6 +1,7 @@
 import type {SectionMeta} from "./types.ts";
 
 export const SECTIONS = {
+    whoami: {id: "whoami", command: "whoami"},
     summary: {id: "summary", command: "cat summary.md"},
     experience: {id: "experience", command: "ls -l experience/"},
     projects: {id: "projects", command: "ls projects/"},

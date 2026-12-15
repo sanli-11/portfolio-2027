@@ -1,0 +1,17 @@
+---
+import type {SectionMeta} from "../data/types.ts";
+
+interface Props {
+    section: SectionMeta;
+    as?: "h2" | "p";
+    class?: string;
+}
+
+const {section, as: Tag = "h2", class: className} = Astro.props;
+---
+
+<Tag id={`${section.id}-heading`} class:list={["font-display text-xl text-ansi-amber", className]} data-reveal>
+    <span class="sr-only">{section.id}</span>
+    <span aria-hidden="true"><span class="text-ansi-green">$</span> <span
+            data-typewriter>{section.command}</span></span>
+</Tag>
