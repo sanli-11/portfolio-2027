@@ -19,11 +19,12 @@ const rows = [
         <ContactLinks links={contact.links}/>
     </div>
     <p class="mt-4 text-lg text-olive-300" data-reveal style="--i:2">{identity.tagline}</p>
-    <p class="mt-4 text-center text-sm text-ansi-amber" data-reveal style="--i:3">{identity.tags.join(' · ')}</p>
+    <p class="mt-4 text-center text-sm text-ansi-amber font-bold" data-reveal
+       style="--i:3">{identity.tags.join(' · ')}</p>
     <dl class="mt-6 grid grid-cols-[4rem_1fr] gap-y-1 text-sm" data-reveal style="--i:4">
         {rows.map(({key, value}) => (
                 <Fragment>
-                    <dt class="text-ansi-cyan">{key}</dt>
+                    <dt class="text-ansi-cyan font-bold">{key}</dt>
                     <dd>{value}</dd>
                 </Fragment>
         ))}

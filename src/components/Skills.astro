@@ -7,7 +7,7 @@ import {portfolio} from '../data/portfolio';
     <dl class="grid grid-cols-[6rem_1fr] gap-y-2 text-sm" data-reveal>
         {portfolio.skills.map(({label, items}) => (
                 <Fragment>
-                    <dt class="text-ansi-cyan">{label}</dt>
+                    <dt class="text-ansi-cyan font-bold">{label}</dt>
                     <dd>{items.join(' · ')}</dd>
                 </Fragment>
         ))}

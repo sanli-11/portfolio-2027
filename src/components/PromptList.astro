@@ -9,6 +9,6 @@ const {items, class: className} = Astro.props;
 
 <ul class:list={["space-y-1 text-olive-200", className]}>
     {items.map((item) => (
-            <li class="before:mr-2 before:text-ansi-green before:content-['>']">{item}</li>
+            <li class="before:mr-2 before:text-ansi-green before:content-['>'] before:font-bold">{item}</li>
     ))}
 </ul>
