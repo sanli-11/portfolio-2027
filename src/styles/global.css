@@ -42,7 +42,7 @@ body::before {
     content: "█";
     margin-left: 0.1em;
     color: var(--color-ansi-green);
-    animation: blink 1s steps(1) infinite;
+    animation: blink 2s steps(1) infinite;
 }
 
 /* Stepped reveal on scroll; --i staggers siblings. Only active once JS adds `.js`. */
