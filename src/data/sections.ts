@@ -5,5 +5,5 @@ export const NAV_SECTIONS: readonly SectionId[] = [
     "projects",
     "skills",
     "education",
+    "interests",
 ];
-

@@ -1,8 +1,9 @@
 ---
 import Section from "./Section.astro";
-import EntryHeading from "./EntryHeading.astro";
 import {portfolio} from "../data/portfolio.ts";
 import {formatDateRange} from "../utils/formatDateRange.ts";
+import EntryHeading from "./EntryHeading.astro";
+import PromptList from "./PromptList.astro";
 ---
 
 <Section id="experience">
@@ -12,11 +13,7 @@ import {formatDateRange} from "../utils/formatDateRange.ts";
                     <p class="mb-1 text-sm text-ansi-cyan">{formatDateRange(job.start, job.end)}</p>
                     <EntryHeading title={`${job.company} — ${job.role}`}
                                   meta={job.location}/>
-                    <ul class="mt-2 space-y-1 text-olive-200">
-                        {job.highlights.map((h) => (
-                                <li class="before:mr-2 before:text-ansi-green before:content-['>']">{h}</li>
-                        ))}
-                    </ul>
+                    <PromptList items={job.highlights} class="mt-2"/>
                 </li>
         ))}
     </ol>

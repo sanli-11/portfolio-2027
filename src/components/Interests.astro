@@ -1,0 +1,11 @@
+---
+import Section from "./Section.astro";
+import PromptList from "./PromptList.astro";
+import {portfolio} from "../data/portfolio.ts";
+---
+
+<Section id="interests">
+    <div data-reveal>
+        <PromptList items={portfolio.interests}/>
+    </div>
+</Section>

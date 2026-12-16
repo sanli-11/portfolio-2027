@@ -4,7 +4,8 @@ export type SectionId =
     | "experience"
     | "projects"
     | "skills"
-    | "education";
+    | "education"
+    | "interests";
 
 export interface Identity {
     name: string;
@@ -65,4 +66,5 @@ export interface PortfolioConfig {
     projects: Project[];
     skills: SkillGroup[];
     education: Education[];
+    interests: string[];
 }
