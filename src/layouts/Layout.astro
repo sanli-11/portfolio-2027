@@ -4,6 +4,8 @@ import "../styles/global.css";
 import {portfolio} from "../data/portfolio.ts";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import Analytics from '@vercel/analytics/astro';
+import SpeedInsights from "@vercel/speed-insights/astro";
 
 interface Props {
     title?: string;
@@ -34,6 +36,9 @@ const {
     <title>{title}</title>
 
     <script is:inline>document.documentElement.classList.add("js");</script>
+
+    <Analytics/>
+    <SpeedInsights/>
 </head>
 <body id="top" class="bg-olive-950 text-olive-100 antialiased">
 <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:p-2 focus:text-ansi-green">Skip to
