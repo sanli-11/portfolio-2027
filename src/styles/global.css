@@ -23,7 +23,6 @@ html {
     scroll-behavior: smooth;
 }
 
-/* CRT scanlines */
 body::before {
     content: "";
     position: fixed;
@@ -37,7 +36,6 @@ body::before {
     );
 }
 
-/* Blinking block cursor */
 .cursor::after {
     content: "█";
     margin-left: 0.1em;
@@ -62,7 +60,7 @@ body::before {
     min-height: 1lh;
 }
 
-.js [data-typewriter]:not(.is-typing) {
+.js [data-typewriter]:not(.is-type-started) {
     visibility: hidden;
 }
 

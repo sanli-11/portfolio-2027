@@ -4,9 +4,9 @@ const VISIBILITY_THRESHOLD = 0.15;
 const prefersReducedMotion = () =>
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function typeText(el: HTMLElement): void {
+function typeOnce(el: HTMLElement): void {
     const text = el.textContent ?? "";
-    el.classList.add("is-typing");
+    el.classList.add("is-type-started");
     if (prefersReducedMotion()) return;
 
     el.textContent = "";
@@ -15,13 +15,13 @@ function typeText(el: HTMLElement): void {
     const step = () => {
         el.textContent = text.slice(0, ++count);
         if (count < text.length) setTimeout(step, TYPING_DELAY_MS);
+        else el.classList.remove("cursor");
     };
     step();
 }
 
 const revealElement = (el: HTMLElement): void => el.classList.add("is-visible");
 
-/** Runs `onVisible` once per element, the first time it scrolls into view. */
 function onFirstVisible(
     selector: string,
     onVisible: (el: HTMLElement) => void,
@@ -46,5 +46,5 @@ function onFirstVisible(
 
 export function initEffects(): void {
     onFirstVisible("[data-reveal]", revealElement);
-    onFirstVisible("[data-typewriter]", typeText);
+    onFirstVisible("[data-typewriter]", typeOnce);
 }
