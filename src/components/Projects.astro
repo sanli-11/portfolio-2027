@@ -1,6 +1,7 @@
 ---
 import Section from './Section.astro';
 import {portfolio} from '../data/portfolio';
+import {Icon} from "astro-icon/components";
 ---
 
 <Section id="projects">
@@ -9,7 +10,10 @@ import {portfolio} from '../data/portfolio';
                 <li data-reveal style={`--i:${i}`}>
                     <h3 class="font-display text-lg">
                         <a href={p.url} rel="noopener"
-                           class="text-olive-50 underline decoration-olive-700 underline-offset-4 hover:text-ansi-green">{p.name}</a>
+                           class="inline-flex items-center gap-1.5 text-olive-50 underline decoration-olive-700 underline-offset-4 hover:text-ansi-green">
+                            <Icon name={"hugeicons:link-04"} class="size-4" aria-hidden="true"/>
+                            {p.name}
+                        </a>
                     </h3>
                     <p class="mt-1 text-olive-200">{p.description}</p>
                     <p class="mt-1 text-sm text-ansi-amber">{p.stack.join(' · ')}</p>
