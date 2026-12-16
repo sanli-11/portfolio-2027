@@ -1,0 +1,19 @@
+---
+import Section from './Section.astro';
+import {portfolio} from '../data/portfolio';
+---
+
+<Section id="projects">
+    <ul class="space-y-6">
+        {portfolio.projects.map((p, i) => (
+                <li data-reveal style={`--i:${i}`}>
+                    <h3 class="font-display text-lg">
+                        <a href={p.url} rel="noopener"
+                           class="text-olive-50 underline decoration-olive-700 underline-offset-4 hover:text-ansi-green">{p.name}</a>
+                    </h3>
+                    <p class="mt-1 text-olive-200">{p.description}</p>
+                    <p class="mt-1 text-sm text-ansi-amber">{p.stack.join(' · ')}</p>
+                </li>
+        ))}
+    </ul>
+</Section>

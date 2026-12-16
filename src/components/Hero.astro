@@ -1,6 +1,5 @@
 ---
 import {portfolio} from "../data/portfolio.ts";
-import {SECTIONS} from "../data/sections.ts";
 import SectionHeading from "./SectionHeading.astro";
 import ContactLinks from "./ContactLinks.astro";
 
@@ -14,13 +13,13 @@ const rows = [
 ---
 
 <section aria-labelledby="hero-name" class="pt-14 pb-6">
-    <SectionHeading section={SECTIONS.whoami} as="p" class="mb-4"/>
+    <SectionHeading id="whoami" as="p" class="mb-4"/>
     <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-3" data-reveal style="--i:1">
         <h1 id="hero-name" class="font-display text-4xl text-olive-50 sm:text-5xl">{identity.name}</h1>
         <ContactLinks links={contact.links}/>
     </div>
-    <p class="mt-4 text-lg text-olive-300" data-reveal style="--i:3">{identity.tagline}</p>
-    <p class="mt-4 text-center text-sm text-ansi-amber" data-reveal style="--i:2">{identity.tags.join(' · ')}</p>
+    <p class="mt-4 text-lg text-olive-300" data-reveal style="--i:2">{identity.tagline}</p>
+    <p class="mt-4 text-center text-sm text-ansi-amber" data-reveal style="--i:3">{identity.tags.join(' · ')}</p>
     <dl class="mt-6 grid grid-cols-[4rem_1fr] gap-y-1 text-sm" data-reveal style="--i:4">
         {rows.map(({key, value}) => (
                 <Fragment>

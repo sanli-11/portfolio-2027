@@ -29,6 +29,7 @@ export const portfolio = {
     experience: [
         {
             company: "Cashout Kingz",
+            location: "Remote",
             role: "Lead developer",
             start: "Nov 2025",
             end: "Sep 2026",
@@ -145,7 +146,7 @@ export const portfolio = {
     education: [
         {
             school: "BUITEMS",
-            degree: "Bachelor Computer Science",
+            degree: "Bachelor of Computer Science",
             gpa: "3.9",
             start: "Sep 2019",
             end: "Sep 2023",

@@ -1,7 +1,10 @@
-export interface SectionMeta {
-    id: string;
-    command: string;
-}
+export type SectionId =
+    | "whoami"
+    | "summary"
+    | "experience"
+    | "projects"
+    | "skills"
+    | "education";
 
 export interface Identity {
     name: string;
@@ -25,7 +28,7 @@ export interface Contact {
 
 export interface Experience {
     company: string;
-    location?: string;
+    location: string;
     role: string;
     start: string;
     end: string | null;

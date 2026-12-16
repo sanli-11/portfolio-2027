@@ -9,14 +9,12 @@ import {NAV_SECTIONS} from "../data/sections.ts";
 
         <nav aria-label="Primary">
             <ul class="flex flex-wrap justify-end gap-x-5 gap-y-1 text-sm">
-                {NAV_SECTIONS.map(({id}) => (
+                {NAV_SECTIONS.map((id) => (
                         <li>
-                            <a href={`#${id}`} class="text-olive-300 transition-colors hover:text-ansi-green">
-                                {id}
-                            </a>
+                            <a href={`#${id}`} class="text-olive-300 transition-colors hover:text-ansi-green">{id}</a>
                         </li>
                 ))}
             </ul>
         </nav>
     </div>
-</header>
+</header>>

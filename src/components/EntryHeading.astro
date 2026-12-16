@@ -1,0 +1,13 @@
+---
+interface Props {
+    title: string;
+    meta?: string;
+}
+
+const {title, meta} = Astro.props;
+---
+
+<div class="flex flex-wrap items-baseline justify-between gap-x-4">
+    <h3 class="font-display text-lg text-olive-50">{title}</h3>
+    {meta && <p class="ml-auto text-sm text-ansi-cyan">{meta}</p>}
+</div>

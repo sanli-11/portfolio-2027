@@ -1,10 +1,9 @@
 ---
 import Section from './Section.astro';
-import {SECTIONS} from '../data/sections';
 import {portfolio} from '../data/portfolio';
 ---
 
-<Section section={SECTIONS.skills}>
+<Section id="skills">
     <dl class="grid grid-cols-[6rem_1fr] gap-y-2 text-sm" data-reveal>
         {portfolio.skills.map(({label, items}) => (
                 <Fragment>

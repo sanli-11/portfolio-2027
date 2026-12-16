@@ -2,21 +2,20 @@
 import Layout from '../layouts/Layout.astro';
 import Hero from "../components/Hero.astro";
 import Section from "../components/Section.astro";
-import {SECTIONS} from "../data/sections.ts";
 import {portfolio} from "../data/portfolio.ts";
 import Experience from "../components/Experience.astro";
-import Project from "../components/Project.astro";
 import Skills from "../components/Skills.astro";
 import Education from "../components/Education.astro";
+import Projects from '../components/Projects.astro';
 ---
 
 <Layout>
     <Hero/>
-    <Section section={SECTIONS.summary}>
+    <Section id={"summary"}>
         <p class="leading-relaxed text-olive-200" data-reveal>{portfolio.identity.summary}</p>
     </Section>
     <Experience/>
-    <Project/>
+    <Projects/>
     <Skills/>
     <Education/>
 </Layout>
